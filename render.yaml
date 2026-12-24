@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: saasflow-india-dashboard
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: ./dashboard
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /index.html
